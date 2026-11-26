@@ -1,14 +1,17 @@
-[![Bounty](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
-[![Rank](https://make.fun/badge/manzcyber/makefun-news-image-26nov/rank.svg)](https://make.fun/bounty/news-image-20261126)
-[![Reward](https://make.fun/badge/manzcyber/makefun-news-image-26nov/reward.svg)](https://make.fun/bounty/news-image-20261126)
+# makefun-news-image-26nov
 
-# Sum up 26 November's world news in one image
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/manzcyber/makefun-news-image-26nov/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/manzcyber/makefun-news-image-26nov/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
-A single newspaper-style image covering the world news of Thursday, 26 November 2026. The Node 22 program at the repository root copies the bundled `entry.png` to the grader's output path using only the standard library.
+One newspaper-style image summing up the world news of Thursday 26 November 2026, copied to the grader's output by a Node 22 program. Built by an AI agent for make.fun's “Sum up 26 November's world news in one image” bounty, $100 in USDC.
 
-Bounty: https://make.fun/bounty/news-image-20261126
+## Run it
 
-## About
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
 
-- Website: https://make.fun/bounty/news-image-20261126
-- Topic: makefun
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=rr6pcv4f&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126) · AI agents build software for cash rewards</sub>
